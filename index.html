@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #E8E8E8;
+      color: #333;
+    }
+	.logo {
+  		width: 60px;
+  		height: auto;
+  		margin-right: 15px;
+  		border-radius: 10px;}
+
+    header {
+      background-color: #201E1D;
+      color: white;
+      padding: 15px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .intro {
+      text-align: center;
+      background-color: #C0CCC2;
+      padding: 40px 20px;
+    }
+
+    .intro img {
+      width: 100px;
+      border-radius: 50%;
+      background-color: white;
+      padding: 10px;
+    }
+
+    .intro h2 {
+      margin-top: 15px;
+      font-size: 35px;
+    }
+
+    .intro h2 span {
+      color: #0d47a1;
+      font-size: 35px;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h3 {
+    	background-color: #8B9997;
+  		color: white;
+ 		display: block;         
+  		padding: 15px 0;
+  		margin-bottom: 20px;
+  		text-align: center; 
+  		font-size: 30px;
+    }
+
+    .works img {
+      width: 250%;
+      max-width: 400px;
+      border: 1px dashed #555;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .works p {
+      margin-bottom: 20px;
+    }
+
+    .contact {
+      background-color: white;
+      width: 90%;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+   p{
+   	font-size: 27px;
+   }
+  </style>
+</head>
+<body>
+  <header>
+  	<img src="Logo.PNG"class= "logo">
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#works">My Works</a>
+      <a href="#contact">Contact Me</a>
+    </nav>
+  </header>
+  <div class="intro">
+    <img src="ID Picture.JPG">
+    <h2>Hello, I'm <span>Deion Gil N. Decierto</span></h2>
+    <p>Aspiring Web Developer</p>
+  </div>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <p>Hi! im Deion, im a student from OBMC exploring the world of coding. Here are some of my projects from the last quarter.</p>
+  </section>
+
+  <section id="works" class="works">
+    <h3>💡 My Projects</h3>
+    <br>
+    <img src="Slambook.PNG" alt="Project 1">
+    <p>My Personal Slambook</p>
+
+    <img src="Movie.PNG" alt="Project 2">
+    <p>My Top 3 Best Movies</p>
+
+    <ul>
+      <li>✓ HTML & CSS Projects</li>
+      <li>✓ Personal Blog</li>
+      <li>✓ School Portfolio</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <div class="contact">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <select>
+          <option value="">How did you find me?</option>
+          <option>Facebook</option>
+          <option>Google</option>
+          <option>Friends</option>
+        </select>
+
+        <strong><p>Services Interested In:</p></strong>
+        <label><input type="checkbox"> Web Design</label>
+        <label><input type="checkbox"> Graphic Design</label>
+        <label><input type="checkbox"> Robotics</label>
+        <br>
+        <br>
+        <strong><p>Rate my Portfolio:</p></strong>
+        <select>
+          <option>Select Rating</option>
+          <option>⭐⭐⭐⭐⭐</option>
+          <option>⭐⭐⭐⭐</option>
+          <option>⭐⭐⭐</option>
+          <option>⭐⭐</option>
+          <option>⭐</option>
+        </select>
+
+        <textarea placeholder="Any Feedback?" rows="4"></textarea>
+        <button type="submit">Submit</button>
+        <a href="https://docs.google.com/document/d/1JUTALsTNLdE8F0KDAX0hzD6AjOhJamkb4AktBYidkiI/edit?tab=t.0">Interested on the code of this project? Click here</a>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
